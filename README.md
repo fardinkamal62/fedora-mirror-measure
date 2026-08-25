@@ -1,3 +1,5 @@
+
+
 <div align="center">
 <img  src="./assets/mime-banner.png" style="width: 40%; height: auto; align-self: center" alt="banner">
 
@@ -42,7 +44,7 @@ A simple Electron app that will help you find Fedora mirrors & run speedtest
 - Clone the repo
 - Run `npm install` to install necessary dependencies
 - Run `npm run electron:run` to run the Electron app
-- To build: run `npm run build:linux` or `npm run build:windows` for Linux and Windows respectively
+- To build: run `npm run build:linux` or `npm run build:windows` for Linux and Windows respectively; the build output is in the `build` directory
 
 
 ## About the old version
